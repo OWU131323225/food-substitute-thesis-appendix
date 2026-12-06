@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "food-substitute"
+version = "0.1.0"
+description = "AI食材置換システム: structured food dictionary tags を使った食材置換推薦ツール"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26.0",
+  "openai",
+  "openpyxl>=3.1.0",
+  "requests>=2.32.0",
+]
+
+[project.scripts]
+food-substitute = "food_substitute.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

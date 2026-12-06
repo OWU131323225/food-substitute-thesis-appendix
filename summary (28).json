@@ -1,0 +1,53 @@
+{
+  "run_id": "gpt-6-luna-new10-v4-retry1",
+  "output_dir": "data/selection_runs/gpt-6-luna-new10-v4-retry1",
+  "cases": 10,
+  "prompt_version": "selection-v3",
+  "model": "gpt-6-luna",
+  "record_count": 2538,
+  "dictionary": "data/food_dictionary_tagged_all.xlsx",
+  "dictionary_sha256": "2dc46a2ebf676103d0b37e550b279dfdb40b795d47a78433d730be654e834e20",
+  "inputs_sha256": "d6b2b8a656b05727becd642a139cc7263476ea9527ed71b56b5a6bcdefbfc2c3",
+  "classic_score_weights": {
+    "role_tags": 0.3,
+    "texture_tags": 0.25,
+    "flavor_tags": 0.2,
+    "capability_tags": 0.15,
+    "lexical_ngrams": 0.1
+  },
+  "classic_score_version": "tag-normalization-v2",
+  "top_k": 3,
+  "retrieval_k": 200,
+  "external_knowledge_enabled": false,
+  "feedback_log_enabled": false,
+  "modes": {
+    "single_ai": {
+      "prediction_coverage": 1.0,
+      "avg_elapsed_seconds": 15.364500000000001,
+      "llm_call_count": 10,
+      "input_tokens": 2565850,
+      "output_tokens": 11527
+    },
+    "single_ai_classic": {
+      "prediction_coverage": 1.0,
+      "avg_elapsed_seconds": 13.537,
+      "llm_call_count": 10,
+      "input_tokens": 593329,
+      "output_tokens": 11099
+    },
+    "multi_ai": {
+      "prediction_coverage": 1.0,
+      "avg_elapsed_seconds": 38.9879,
+      "llm_call_count": 40,
+      "input_tokens": 5161971,
+      "output_tokens": 32134
+    },
+    "multi_ai_classic": {
+      "prediction_coverage": 1.0,
+      "avg_elapsed_seconds": 37.1315,
+      "llm_call_count": 40,
+      "input_tokens": 1217232,
+      "output_tokens": 33332
+    }
+  }
+}

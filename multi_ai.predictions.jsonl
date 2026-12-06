@@ -1,0 +1,10 @@
+{"id": "H01", "candidates": [{"candidate_id": 397, "ingredient_name": "だいず　［その他］　大豆たんぱく　粒状大豆たんぱく"}, {"candidate_id": 401, "ingredient_name": "だいず　［その他］　大豆たんぱく　繊維状大豆たんぱく"}, {"candidate_id": 104, "ingredient_name": "こむぎ　［その他］　小麦たんぱく　粒状"}]}
+{"id": "H02", "candidates": [{"candidate_id": 1854, "ingredient_name": "＜畜肉類＞　ぶた　［ひき肉］　生"}]}
+{"id": "H04", "candidates": [{"candidate_id": 1107, "ingredient_name": "（ひらたけ類）　エリンギ　焼き"}, {"candidate_id": 1085, "ingredient_name": "しいたけ　生しいたけ　原木栽培　油いため"}, {"candidate_id": 686, "ingredient_name": "（トマト類）　ドライトマト"}]}
+{"id": "H07", "candidates": [{"candidate_id": 394, "ingredient_name": "だいず　［その他］　豆乳　豆乳"}, {"candidate_id": 2456, "ingredient_name": "＜香辛料類＞　からし　練りマスタード"}]}
+{"id": "N05", "candidates": [{"candidate_id": 2358, "ingredient_name": "＜調味料類＞　（食酢類）　穀物酢"}, {"candidate_id": 2361, "ingredient_name": "＜調味料類＞　（食酢類）　果実酢　ぶどう酢"}, {"candidate_id": 2359, "ingredient_name": "＜調味料類＞　（食酢類）　米酢"}]}
+{"id": "H14", "candidates": [{"candidate_id": 171, "ingredient_name": "こめ　［うるち米製品］　米粉めん"}, {"candidate_id": 172, "ingredient_name": "こめ　［うるち米製品］　ビーフン"}, {"candidate_id": 271, "ingredient_name": "＜でん粉・でん粉製品＞　（でん粉製品）　でん粉めん　生"}]}
+{"id": "H18", "candidates": [{"candidate_id": 443, "ingredient_name": "ごま　ねり"}]}
+{"id": "H13", "candidates": [{"candidate_id": 167, "ingredient_name": "こめ　［うるち米製品］　米粉"}, {"candidate_id": 260, "ingredient_name": "＜でん粉・でん粉製品＞　（でん粉類）　米でん粉"}, {"candidate_id": 265, "ingredient_name": "＜でん粉・でん粉製品＞　（でん粉類）　とうもろこしでん粉"}]}
+{"id": "N09", "candidates": [{"candidate_id": 2003, "ingredient_name": "＜牛乳及び乳製品＞　（練乳類）　無糖練乳"}, {"candidate_id": 1995, "ingredient_name": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　濃厚"}]}
+{"id": "H15", "candidates": [{"candidate_id": 2366, "ingredient_name": "＜調味料類＞　（だし類）　昆布だし　水出し"}, {"candidate_id": 2367, "ingredient_name": "＜調味料類＞　（だし類）　昆布だし　煮出し"}, {"candidate_id": 2370, "ingredient_name": "＜調味料類＞　（だし類）　しいたけだし"}]}
